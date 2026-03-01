@@ -181,8 +181,186 @@ else{
 for(let i=1; i<11; i++){
 	console.log(i);
 }
+//Student Information
+var name = "Naveed";
+let age = 35;
+const isStudent = true;
+console.log(`My name is: ${name} and I am: ${age} year old. Student: ${isStudent}`);
 
+//Task2 Data Type Checker
+//Data type String
+var name = "Naveed";
+console.log("This is :", typeof name);
+
+//Data type Number
+let age1 = 35;
+console.log("This is: ", typeof age1);
+
+//Data type Boolean
+const bool = true;
+console.log("This is: ", typeof bool);
+
+//Data type undefined
+let a;
+console.log("This is: ", typeof a);
+
+//Data type null
+let b=null;
+console.log("This is: ", typeof b);
+
+//Task 3: Simple Calculator
+let num1 = 10;
+let num2 = 5;
+
+//Additon
+let sum = num1 + num2;
+console.log("Addition: ", sum);
+
+//Subtraction
+let subtraction = num1 - num2;
+console.log("Subtraction:", subtraction);
+
+//Multiplication
+let multiplication = num1 * num2;
+console.log("Multiplication:", multiplication);
+
+//Division
+let Division = num1 / num2;
+console.log("Division:", Division);
+
+//Task4 Temperature Converter
+const C = 25;
+const f = (C * 9 / 5) + 32;
+console.log("Temperature in fahrenheit: ", f);
+
+
+//Part 2: Conditions
+//Task 5: Even or Odd
+let Number1 = 17;
+if (Number1 % 2 === 0){
+console.log("This is an Even Number");
+} else {
+	console.log("This is an Odd Number");
+}
+
+//Task 6: Grade Checker
+let marks = 59;
+if (marks >= 90){
+	console.log("Grade is A+");
+}
+else if(marks >= 80){
+	console.log("Grade: B");
+}
+else if(marks >= 70){
+	console.log("Grade: C");
+}
+else if(marks >= 60){
+	console.log("Grade: D");
+}
+else{
+	console.log("Fail");
+}
+//Task 7: Age Eligibility
+let age2 = 17;
+if(age2 >=18){
+	console.log("You can Vote");
+}
+else{
+	console.log("You cannot vote");
+}
+//let num2=10;
+for(let i=1; i<11; i++){
+	console.log(i);
+}
+//if(!isNaN(number)){
+//	console.log('Multiplication table for ${number}:');
+//}
 let n = 5; // The number for which to generate the table
 for (let i = 1; i <= 10; i++) {
   console.log(`${n} x ${i} = ${n * i}`); // Uses template literals for clean output
+}
+//Task1 Check Number
+let numbr=0;
+	if (numbr>0){
+		console.log("Positive");
+	}
+	else if (numbr<0){
+		console.log("Negative");
+	}
+	else {
+		console.log("Zero");
+	}
+
+//Task2 Check the largest number
+const number = [5, 10, 40, 90];
+const maxNumber = Math.max(...number);
+console.log("The largest number is: ", maxNumber);
+
+//Task3 Simple login sytem
+let correctUserName = "admin";
+let correctPassword = "123";
+if (correctUserName === "admin" && correctPassword === "1234"){
+	console.log("Login Successful");
+}else{
+	console.log("Invalid Credentials");
+}
+
+//Task4 Calculate Electricity Bill
+const units = 250;
+const unitPrice1 = 10;
+const unitPrice2 = 15;
+const unitPrice3 = 20;
+if(units<=100){
+	console.log("Calculated Bill: ", units * unitPrice1);
+}
+else if (units<=200) {
+	console.log("Total Bill: ", units * unitPrice2);
+}
+else{
+	console.log("Total Bill:", units * unitPrice3);
+}
+
+//Task5 Print Even Numbers from 1-50
+for(let j=1; j<50; j++){
+if(j % 2 === 0)
+	console.log("Even Numbers from 1-50 are: ", j);
+}
+
+//Task6 Print Even Numbers from 1-50
+for(let k=20; k<=0; k--){
+console.log(k);
+}
+
+//Task5	
+	
+	function myCSS() {
+    document.getElementById("demo").innerHTML = "First Paragraph through JavaScript Command";
+    document.getElementById("demo").style.fontSize = "25px";
+    document.getElementById("demo").style.backgroundColor = "white";
+	document.getElementById("demo").style.color = "blue";
+	}
+	
+let students = [
+	{
+		name: "Naveed",
+		age	: 35,
+		Class: "BS(CS)",
+		CourseDetails:{
+			name : "Physics",
+			CrHrs : 4,
+			marks : 70}
+	},
+	{	name: "Waseem",
+		age: 45,
+		Class: "MS(CS)",
+			name: "Chemistry",
+			CrHrs: "3",
+			marks: 80
+		}
+	]
+	console.log(students[1].name);
+let n = 5; // The number for which to generate the table
+for (let i = 1; i <= 10; i++) {
+  console.log(`${n} x ${i} = ${n * i}`); // Uses template literals for clean output
+
 }
